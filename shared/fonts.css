@@ -1,0 +1,13 @@
+/* r3lik.com type. Every face is under the SIL Open Font License 1.1 (licence texts in fonts/OFL-*.txt).
+   Michroma: wordmark and section labels. One weight; it is very wide, so it is set at 68% via size-adjust.
+   Archivo: body text; the same variable file held at its narrowest width (62%) is "Archivo Condensed" (hero line, ledes).
+   Instrument Serif Italic: chkm8's voice. JetBrains Mono: labels, data, console. */
+@font-face{font-family:"Archivo Condensed";font-style:normal;font-weight:100 900;font-stretch:62%;font-display:swap;src:url(../fonts/Archivo-normal-100_900.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../fonts/Archivo-normal-100_900.woff2) format("woff2")}
+@font-face{font-family:"Michroma";font-style:normal;font-weight:100 900;font-display:swap;size-adjust:68%;src:url(../fonts/Michroma-400.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(../fonts/JetBrainsMono-Regular.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:700;font-display:swap;src:url(../fonts/JetBrainsMono-Bold.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/InstrumentSerif-Regular.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/InstrumentSerif-Italic.woff2) format("woff2")}
+/* chkm8's voice = Instrument Serif Italic, exposed as an upright family so `font:` shorthands work */
+@font-face{font-family:"chkm8 Voice";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/InstrumentSerif-Italic.woff2) format("woff2")}
